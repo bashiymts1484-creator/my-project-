@@ -1,0 +1,67 @@
+[
+  {
+    "id": "deal_001",
+    "brandName": "FASHION STORE",
+    "productImageUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&h=800&fit=crop",
+    "discountPercent": 50,
+    "originalPrice": 19800,
+    "salePrice": 9900,
+    "dealTitle": "期間限定セール",
+    "ctaText": "今すぐ購入",
+    "backgroundColor": "#1a1a2e",
+    "accentColor": "#e94560",
+    "currency": "¥"
+  },
+  {
+    "id": "deal_002",
+    "brandName": "TECH SHOP",
+    "productImageUrl": "https://images.unsplash.com/photo-1585386959984-a4155224a1ad?w=800&h=800&fit=crop",
+    "discountPercent": 30,
+    "originalPrice": 45000,
+    "salePrice": 31500,
+    "dealTitle": "FLASH SALE",
+    "ctaText": "詳細を見る",
+    "backgroundColor": "#0f3460",
+    "accentColor": "#e94560",
+    "currency": "¥"
+  },
+  {
+    "id": "deal_003",
+    "brandName": "BEAUTY LAB",
+    "productImageUrl": "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=800&h=800&fit=crop",
+    "discountPercent": 40,
+    "originalPrice": 8800,
+    "salePrice": 5280,
+    "dealTitle": "特別割引",
+    "ctaText": "今だけ！",
+    "backgroundColor": "#2d1b69",
+    "accentColor": "#f7971e",
+    "currency": "¥"
+  },
+  {
+    "id": "deal_004",
+    "brandName": "SPORTS GEAR",
+    "productImageUrl": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&h=800&fit=crop",
+    "discountPercent": 60,
+    "originalPrice": 22000,
+    "salePrice": 8800,
+    "dealTitle": "シーズンオフセール",
+    "ctaText": "ゲットする",
+    "backgroundColor": "#1b1b2f",
+    "accentColor": "#00d2ff",
+    "currency": "¥"
+  },
+  {
+    "id": "deal_005",
+    "brandName": "HOME DECOR",
+    "productImageUrl": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&h=800&fit=crop",
+    "discountPercent": 25,
+    "originalPrice": 35000,
+    "salePrice": 26250,
+    "dealTitle": "新生活応援セール",
+    "ctaText": "チェックする",
+    "backgroundColor": "#1a2a1a",
+    "accentColor": "#56ab2f",
+    "currency": "¥"
+  }
+]
